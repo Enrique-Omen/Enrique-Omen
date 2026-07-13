@@ -1,63 +1,57 @@
 <h1 align="center">Enrique López Salazar</h1>
 
 <p align="center">
-  <b>AI &amp; Backend Engineer</b> · Founder of <a href="https://omen-it.tech">OMEN</a><br/>
-  León, Guanajuato, México (UTC−6, full overlap with US Central)
+  <b>AI &amp; Backend Engineer</b> — I operate LLM agents in production, on Linux infrastructure I harden myself.
 </p>
 
 <p align="center">
-  <a href="https://omen-it.tech">omen-it.tech</a> ·
-  <a href="https://linkedin.com/in/enrique-lopez-salazar">LinkedIn</a> ·
-  <a href="mailto:enrique-ai@omen-it.tech">enrique-ai@omen-it.tech</a>
+  <a href="https://omen-it.tech"><img alt="Live demo" src="https://img.shields.io/badge/live_demo-omen--it.tech-0b7285?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/enrique-lopez-salazar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-enrique--lopez--salazar-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:enrique-ai@omen-it.tech"><img alt="Email" src="https://img.shields.io/badge/email-enrique--ai@omen--it.tech-4a5568?style=flat-square&logo=maildotru&logoColor=white"></a>
+  <img alt="Location" src="https://img.shields.io/badge/León,_MX-UTC−6_·_full_US_Central_overlap-4a5568?style=flat-square">
 </p>
 
 ---
 
-There is an LLM agent answering visitors on **[omen-it.tech](https://omen-it.tech)** right now. It streams
-its replies over SSE, extracts the visitor's details mid-conversation behind a deterministic persistence
-gate, and hands the lead to a human for confirmation over WhatsApp before anything is written down. It
-costs about **$0.008 per conversation**. I designed it, shipped it, and I administer the server it runs on.
+An LLM agent is answering visitors on **[omen-it.tech](https://omen-it.tech)** right now. It streams over SSE,
+extracts the visitor's details mid-conversation behind a deterministic persistence gate, and hands the lead to a
+human on WhatsApp before anything is written down. It costs **~$0.008 per conversation**. I designed it, shipped
+it, and I administer the server it runs on.
 
-I don't prototype agents and hand them off. I operate them in production, on Linux infrastructure I harden
-myself — and when the economics changed, I migrated its LLM provider three times (Groq → Gemini → DeepSeek)
-with surgical changes and no downtime.
+I don't prototype agents and hand them off. When the economics changed, I migrated that agent's LLM provider
+**three times — Groq → Gemini → DeepSeek — with no downtime.**
 
-### What I run
+### Systems I run
 
-- **[OMEN concierge](https://omen-it.tech)** — production AI lead capture. FastAPI, streaming chat over SSE,
-  LLM field extraction gated by deterministic rules, human-in-the-loop confirmation over WhatsApp,
-  transactional email. Front-end: **[omen-landing](https://github.com/Enrique-Omen/omen-landing)**.
-- **[Settle](https://github.com/Enrique-Omen/settle)** — an autonomous accounts-receivable agent. It ranks
-  overdue B2B invoices by expected recovery, picks the cheapest channel that is likely to work (email, SMS,
-  or an AI voice call over Twilio), pays for its own usage from a live ledger, and takes a success fee through
-  Stripe Connect — and skips outreach entirely when chasing costs more than it recovers. Built solo in about a
-  week for the NVIDIA × Stripe × Nous Research hackathon.
-- **Vault** — an unattended knowledge pipeline, 500+ items and running:
-  **[vault-capture](https://github.com/Enrique-Omen/vault-capture)** (iOS Share Sheet → self-hosted FastAPI →
-  clean Markdown in a git-backed vault) feeds
-  **[vault-triage](https://github.com/Enrique-Omen/vault-triage)** (scheduled LLM classification, enrichment,
-  Whisper transcription, daily digest — fail-soft and idempotent, so a bad run never loses an item).
-- **Asuka** — a 24/7 personal-agent platform on my own VPS: WhatsApp bridge (Node.js / Baileys), LLM planner,
-  systemd-hardened services with seccomp, and a strict pull-only trust model between hosts.
+| System | What it is | The hard part |
+|---|---|---|
+| **[OMEN concierge](https://omen-it.tech)** · <sub>[omen-landing](https://github.com/Enrique-Omen/omen-landing)</sub> | Production AI lead capture — FastAPI, SSE streaming chat, human-in-the-loop over WhatsApp | LLM extraction gated by deterministic rules, so the model never decides what gets persisted. **~$0.008/conversation**, 3 provider migrations, zero downtime |
+| **[settle](https://github.com/Enrique-Omen/settle)** | Autonomous accounts-receivable agent — Twilio voice, Stripe Connect, live P&L | Unit economics per channel from empirical outcomes: it **skips outreach when chasing costs more than it recovers**. Built solo in ~1 week |
+| **[vault-capture](https://github.com/Enrique-Omen/vault-capture)** → **[vault-triage](https://github.com/Enrique-Omen/vault-triage)** | Unattended knowledge pipeline — iOS Share Sheet → FastAPI → Whisper → LLM triage → daily digest | **500+ items, no babysitting.** Fail-soft and idempotent: a bad run never loses or blocks an item |
+| **Asuka** <sub>(private)</sub> | 24/7 personal-agent platform on my own VPS — WhatsApp bridge (Baileys), LLM planner | systemd + seccomp sandboxing, pull-only trust model between hosts |
 
-Through OMEN I've also delivered three client platforms end-to-end — e-commerce, school cafeteria ordering,
-and fitness coaching.
+Through **[OMEN](https://omen-it.tech)** I've also delivered three client platforms end-to-end — e-commerce,
+school-cafeteria ordering, and fitness coaching.
 
 ### Security is a design constraint, not a final layer
 
-Strict Content-Security-Policy with no inline scripts, layered rate limiting (nginx + application), TLS,
-UFW/fail2ban, least-privilege service accounts, and systemd sandboxing with seccomp — from the first commit,
-not bolted on before launch.
+Strict CSP with no inline scripts · layered rate limiting (nginx + application) · systemd sandboxing with seccomp ·
+UFW/fail2ban · least-privilege service accounts · TLS, DNS and full email auth (SPF/DKIM/DMARC) on domains I run.
+From the first commit — not bolted on before launch.
 
 ### Stack
 
-`Python` · `FastAPI` · `SSE` · `Node.js` · `JavaScript` · `React` · `HTMX` · `SQLite` · `Linux (Ubuntu)` ·
-`nginx` · `systemd / seccomp` · `Git` ·
-`LLM APIs (Anthropic · Gemini · DeepSeek · Groq · NVIDIA)` · `Whisper` · `Stripe / Stripe Connect` · `Twilio`
+| | |
+|---|---|
+| **Languages** | Python · JavaScript · Bash · SQL |
+| **Backend** | FastAPI · SSE · Node.js · SQLite |
+| **AI** | LLM APIs (Anthropic · Gemini · DeepSeek · Groq · NVIDIA NIM) · Whisper · agent loops, tool use, structured extraction |
+| **Infra** | Ubuntu · nginx · systemd/seccomp · UFW/fail2ban · TLS · DNS/SPF/DKIM/DMARC |
+| **Frontend** | React · HTMX · vanilla JS (zero-build) |
+| **Payments / Telephony** | Stripe · Stripe Connect · Twilio |
 
 ---
 
 <p align="center">
-  <i>Open to remote roles and consulting work.</i> ·
-  <a href="mailto:enrique-ai@omen-it.tech">enrique-ai@omen-it.tech</a>
+  <i>Open to remote roles and consulting.</i> · <a href="mailto:enrique-ai@omen-it.tech">enrique-ai@omen-it.tech</a>
 </p>
