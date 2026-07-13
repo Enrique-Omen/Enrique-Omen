@@ -55,3 +55,5 @@ From the first commit — not bolted on before launch.
 <p align="center">
   <i>Open to remote roles and consulting.</i> · <a href="mailto:enrique-ai@omen-it.tech">enrique-ai@omen-it.tech</a>
 </p>
+
+<!-- profile README -->
