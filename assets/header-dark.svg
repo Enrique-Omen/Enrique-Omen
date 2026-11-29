@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Terminal: Enrique López Salazar, builds LLM agents, León Mexico, open to remote roles">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.p{fill:#58a6ff}.t{fill:#e6edf3}.d{fill:#8b949e}.k{fill:#3fb950}
+.cl rect{width:0;animation:ty 1.4s steps(34,end) forwards}
+@keyframes ty{to{width:520px}}
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.e{stroke:#30363d;stroke-width:1.5;fill:none;stroke-dasharray:5 5;animation:fl 1.6s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-20}}
+.n{fill:#0d1117;stroke:#58a6ff;stroke-width:1.5}
+.pu{animation:pu 3s ease-in-out infinite}@keyframes pu{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cl rect{width:520px}}
+</style>
+<rect width="900" height="260" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="5" fill="#30363d"/><circle cx="42" cy="22" r="5" fill="#30363d"/><circle cx="60" cy="22" r="5" fill="#30363d"/>
+<line x1="0" y1="42" x2="900" y2="42" stroke="#30363d"/>
+<defs>
+<clipPath id="c0" class="cl"><rect x="30" y="54" height="46" style="animation-delay:0.3s"/></clipPath>
+<clipPath id="c1" class="cl"><rect x="30" y="102" height="46" style="animation-delay:1.9000000000000001s"/></clipPath>
+<clipPath id="c2" class="cl"><rect x="30" y="150" height="46" style="animation-delay:3.5s"/></clipPath>
+<clipPath id="c3" class="cl"><rect x="30" y="198" height="46" style="animation-delay:5.1000000000000005s"/></clipPath>
+</defs>
+<text x="30" y="72" class="p" clip-path="url(#c0)">$ whoami</text>
+<text x="30" y="94" class="t" clip-path="url(#c0)" style="font-size:15px">Enrique López Salazar, builds LLM agents</text>
+<text x="30" y="120" class="p" clip-path="url(#c1)">$ where</text>
+<text x="30" y="142" class="t" clip-path="url(#c1)" style="font-size:15px">León, Mexico, UTC-6, open to remote</text>
+<text x="30" y="168" class="p" clip-path="url(#c2)">$ ls ./now</text>
+<text x="30" y="190" class="t" clip-path="url(#c2)" style="font-size:15px">agents / evals / tax compliance on AWS</text>
+<text x="30" y="216" class="p" clip-path="url(#c3)">$ tests</text>
+<text x="30" y="238" class="k" clip-path="url(#c3)" style="font-size:15px">682 passing, client system</text>
+<path class="e" d="M700 90L780 170"/>
+<path class="e" d="M700 90L640 190"/>
+<path class="e" d="M700 90L840 80"/>
+<path class="e" d="M780 170L740 230"/>
+<path class="e" d="M640 190L740 230"/>
+<path class="e" d="M780 170L840 80"/>
+<circle class="n" cx="700" cy="90" r="11" style="animation-delay:0.0s"/>
+<circle class="n pu" cx="780" cy="170" r="7" style="animation-delay:0.6s"/>
+<circle class="n pu" cx="640" cy="190" r="7" style="animation-delay:1.2s"/>
+<circle class="n pu" cx="840" cy="80" r="7" style="animation-delay:1.7999999999999998s"/>
+<circle class="n pu" cx="740" cy="230" r="7" style="animation-delay:2.4s"/>
+<text x="670" y="62" class="d" style="font-size:12px">agent</text>
+</svg>
