@@ -6,18 +6,23 @@
 
 I build LLM agents and the tests that keep them honest. I started programming in 2024. Before that I spent seven years in sales and client work in my family's leather business, so I am used to talking to the person who pays.
 
+I run [**OMEN**](https://omen-it.tech), a software and AI lab in León, Mexico. OMEN is in Anthropic's Claude for Startups program and in Cartesia Startups.
+
 **Open to remote roles:** Forward Deployed, AI and agents engineering. León, Mexico, UTC-6, good overlap with U.S. hours. English and Spanish.
 
-## Now building
+## Public projects
 
-| Project | What it is | Status |
-|---|---|---|
-| [**llm-eval-harness**](https://github.com/Enrique-Omen/llm-eval-harness) | Runs a prompt or agent against a golden set, scores it with simple checks (exact, regex, JSON Schema, LLM judge) and fails the build when a change breaks a case that used to pass. Replay mode runs offline with no API keys. Anthropic and Gemini providers. | Public |
+| Project | What it is |
+|---|---|
+| [**MAGI**](https://github.com/Enrique-Omen/magi) | A tiny judge for closed-choice decisions, plus a scorer that tests whether its probabilities can be trusted. Rust and Python, synthetic data. |
+| [**llm-eval-harness**](https://github.com/Enrique-Omen/llm-eval-harness) | Runs a prompt or agent against a golden set, scores it with simple checks and fails the build when a change breaks a case that used to pass. Replay mode runs offline with no API keys. |
+| [**Settle**](https://github.com/Enrique-Omen/settle) | Accounts-receivable agent that prices every outreach and skips the ones that would lose money. Hackathon project, seeded demo data. |
+| [**vault-capture**](https://github.com/Enrique-Omen/vault-capture) and [**vault-triage**](https://github.com/Enrique-Omen/vault-triage) | iOS Share Sheet to a self-hosted FastAPI that saves content as Markdown, then scripts that classify it and a local search over the result. |
 
-## Other public projects
+## Try it
 
-- [**settle**](https://github.com/Enrique-Omen/settle): autonomous accounts-receivable agent with Twilio voice and Stripe Connect. Hackathon, about a week. It verifies webhook signatures before touching the ledger.
-- [**vault-capture**](https://github.com/Enrique-Omen/vault-capture) → [**vault-triage**](https://github.com/Enrique-Omen/vault-triage): iOS Share Sheet to a self-hosted FastAPI, Whisper and an LLM that classifies what I save.
+- [What of your company is visible from the internet](https://omen-it.tech/demos/superficie-expuesta/): type a domain and see which of about 40 common subdomains resolve in public DNS. ULTRON, passive mode only.
+- [Aguinaldo calculator](https://omen-it.tech/herramientas/aguinaldo/): Mexican year-end bonus with income tax. Free, no sign-up, runs in the browser.
 
 ## Freelance work
 
@@ -35,24 +40,7 @@ I build and run software for small businesses. Some of it:
 
 ## Stack
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-Also: Gemini, NVIDIA NIM, RAG with pgvector, MCP, Terraform, Kubernetes, Azure, Go, Java.
-
-## Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enrique-Omen/Enrique-Omen/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enrique-Omen/Enrique-Omen/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution graph with a snake eating the commits" src="https://raw.githubusercontent.com/Enrique-Omen/Enrique-Omen/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+Python, TypeScript, Rust, FastAPI, PostgreSQL, Docker, AWS, Cloudflare Workers, Claude API. Also: Gemini, NVIDIA NIM, RAG with pgvector, MCP, Terraform, Kubernetes, Azure, Go, Java.
 
 ## Find me
 
